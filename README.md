@@ -54,3 +54,16 @@ FUTURE_DS_02/
 
 ## Outcome
 This project demonstrates real-world customer retention analytics and business-focused insight generation.
+## Project Visualizations
+
+### Churn Distribution
+![Churn Distribution](churn_distribution.png)
+
+### Contract vs Churn
+![Contract vs Churn](contract_vs_churn.png)
+
+### Monthly Charges vs Churn
+![Monthly Charges vs Churn](monthlycharges_vs_churn.png)
+
+### Customer Tenure Distribution
+![Tenure Distribution](tenure_distribution.png)

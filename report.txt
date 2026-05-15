@@ -1,0 +1,21 @@
+
+CUSTOMER RETENTION & CHURN ANALYSIS REPORT
+
+Total Customers: 7043
+Overall Churn Rate: 26.54%
+
+Findings:
+1. Month-to-month contract customers have the highest churn.
+2. Customers paying higher monthly charges are more likely to churn.
+3. Long-term customers show stronger retention.
+4. Electronic check users exhibit relatively higher churn.
+
+Recommendations:
+- Promote annual subscription plans.
+- Introduce loyalty rewards.
+- Improve customer onboarding.
+- Provide personalized retention offers.
+
+Conclusion:
+Customer retention can be improved by focusing on customer experience,
+pricing strategies, and long-term engagement initiatives.
